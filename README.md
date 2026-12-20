@@ -30,3 +30,5 @@ This is done by Alyana Akupova. I do not usually code on Python, so I used help 
 
 ## How to Run
 Use streamlit run app.py in Terminal.
+
+## YouTube video of the project working: https://youtu.be/-jQ1mMReKv4
