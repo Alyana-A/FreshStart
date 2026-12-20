@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly.express
+pathlib, Path
+date, timedelta
+math
